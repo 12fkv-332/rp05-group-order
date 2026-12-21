@@ -22,7 +22,7 @@ This project checks hackathon team registration rules and tracks team status for
 
 ## Team
 
-- **Member 1 Name (`@username1`)** — Product Owner
+- **Member 1 Name (`@Yalyousef002Tuwaiq`)** — Product Owner
 
 - **Member 2 Name (`@username2`)** — Software Developer
 
