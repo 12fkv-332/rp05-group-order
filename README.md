@@ -27,3 +27,4 @@ This project checks hackathon team registration rules and tracks team status for
 - **Member 2 Name (`@username2`)** — Software Developer
 
 - **Member 3 Name (`@username3`)** — QA Tester & QA Engineer *(one member holding two roles)*
+.
